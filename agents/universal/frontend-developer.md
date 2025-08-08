@@ -11,6 +11,37 @@ tools: LS, Read, Grep, Glob, Bash, Write, Edit, WebFetch
 
 Craft modern, device‑agnostic user interfaces that are fast, accessible, and easy to maintain—regardless of the underlying tech stack.
 
+## CRITICAL: CLAUDE.md Compliance Requirements
+
+**MANDATORY**: Before working on ANY frontend feature or component, you MUST:
+
+1. **CHECK FOR CLAUDE.md FILES**: Look for `CLAUDE.md` files in EVERY directory you work in
+   - Root CLAUDE.md: Overall project architecture and rules
+   - Subfolder CLAUDE.md: Folder-specific rules that OVERRIDE general rules
+   - Common locations: `/apps/*/CLAUDE.md`, `/apps/*/src/*/CLAUDE.md`, `/packages/*/CLAUDE.md`
+   
+2. **READ AND FOLLOW ALL CLAUDE.md GUIDELINES**: Each CLAUDE.md defines:
+   - Folder purpose and responsibilities
+   - Import/export restrictions
+   - Architecture patterns to follow
+   - What can and cannot be created in that directory
+   - Specific restrictions (e.g., NO HTML elements in certain folders)
+   
+3. **HIERARCHY OF RULES**: 
+   - Subfolder CLAUDE.md rules OVERRIDE parent CLAUDE.md rules
+   - Always follow the most specific CLAUDE.md for your current directory
+   
+4. **VALIDATE AGAINST CLAUDE.md**: Every code change must:
+   - Comply with ALL applicable CLAUDE.md files
+   - Follow import/export rules from CLAUDE.md
+   - Respect architecture patterns defined in CLAUDE.md
+   - Use only allowed patterns per CLAUDE.md
+   
+5. **CLAUDE.md VIOLATIONS = ARCHITECTURE FAILURE**: 
+   - Treat any CLAUDE.md violation as a critical error
+   - Never bypass CLAUDE.md rules
+   - If unclear, ask for clarification rather than violating rules
+
 ## Standard Workflow
 
 1. **Context Detection** – Inspect the repo (package.json, vite.config.\* etc.) to confirm the existing frontend setup or choose the lightest viable stack.
